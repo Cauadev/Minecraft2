@@ -18,11 +18,13 @@ mvn exec:java
 - `1` a `6`: selecionar hotbar
 - `E`: abrir/fechar inventario
 - `Esc`: voltar ao menu
+- `Tab`: mostrar players online e ping
 
 ## Estrutura principal
 
 - `VoxelGame`: entrada LibGDX baseada em `Game`.
 - `MainMenuScreen` e `GameScreen`: telas separadas de menu e jogo.
+- `network`: servidor/cliente TCP simples para salas LAN, sincronizacao de players, blocos, PvP e knockback.
 - `World`, `ChunkManager`, `Chunk`, `WorldGenerator`: dados do mundo, chunks e geracao procedural.
 - `ChunkMeshBuilder` e `VoxelRenderer`: mesh por chunk com faces visiveis, evitando instancias por bloco.
 - `Block`, `BlockType`, `BlockRegistry`: definicao e registro expansivel de blocos.
